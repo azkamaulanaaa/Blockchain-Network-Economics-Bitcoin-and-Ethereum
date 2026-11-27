@@ -1,0 +1,5 @@
+Source ID,Author,Year,Title,URL,Source type,Verification note,Use
+BTC,Blockchain.com,n.d.,"Bitcoin block 840,000",https://www.blockchain.com/explorer/blocks/btc/840000,Block explorer,Source reviewed online; selected evidence extracted; original provider files not archived.,Evidence source
+ETH1,Etherscan,n.d.-a,Ethereum block 15537393,https://etherscan.io/block/15537393,Block explorer,Source reviewed online; selected evidence extracted; original provider files not archived.,Evidence source
+ETH2,Etherscan,n.d.-b,Ethereum block 15537394,https://etherscan.io/block/15537394,Block explorer,Source reviewed online; selected evidence extracted; original provider files not archived.,Evidence source
+NAK,"Nakamoto, S.",2008,Bitcoin: A peer-to-peer electronic cash system,https://bitcoin.org/bitcoin.pdf,Technical paper (not peer reviewed),Source reviewed online; original provider files not archived.,Manuscript reference

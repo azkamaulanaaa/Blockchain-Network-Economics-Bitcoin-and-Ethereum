@@ -1,0 +1,3 @@
+measure,value,unit,provenance
+BTC fee share,92.33140125544163,percent,Direct arithmetic or count; independent arithmetic check (not R output)
+fee per reported transaction,0.012336262295081966,BTC,Direct arithmetic or count; independent arithmetic check (not R output)

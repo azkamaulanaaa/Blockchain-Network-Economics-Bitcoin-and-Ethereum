@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: Please cite this repository when using its research materials or analytical
+  code.
+title: 'Blockchain Network Economics: Bitcoin and Ethereum'
+authors:
+- given-names: Azka
+  family-names: Maulana
+version: 0.3.1
+type: software
+url: https://github.com/azkamaulanaaa/Blockchain-Network-Economics-Bitcoin-and-Ethereum

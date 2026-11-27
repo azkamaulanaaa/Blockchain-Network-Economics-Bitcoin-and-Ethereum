@@ -1,0 +1,4 @@
+"network","block height","transactions","fee total native","subsidy native","source id"
+"BTC",840000,3050,37.6256,3.125,"BTC"
+"ETH",15537393,1,NA,NA,"ETH1"
+"ETH",15537394,80,NA,NA,"ETH2"
