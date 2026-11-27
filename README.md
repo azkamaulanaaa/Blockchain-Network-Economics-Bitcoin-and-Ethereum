@@ -4,7 +4,7 @@ Three published block records describe Bitcoin block 840,000 and Ethereum blocks
 
 ## Working paper
 
-[Read the working paper (Word)](Working%20Paper.docx).
+[Read the working paper](Working%20Paper.pdf).
 
 ## Research materials
 
